@@ -14,6 +14,8 @@ Offline transcription with no internet required
 
 Private on-device processing
 
+Unlimited and Batch Transcriptions
+
 Fast transcription using NVIDIA GPU
 
 Works on CPU transcription
