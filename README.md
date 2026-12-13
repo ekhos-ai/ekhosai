@@ -9,6 +9,7 @@ EKHOS AI is a privacy-focused transcription application that converts audio and 
 Unlike many transcription tools that upload recordings to external servers, EKHOS AI processes your audio locally on your computer. Sensitive conversations, interviews, meetings, and recordings remain private.
 
 ⚡ Key Features
+
 Offline transcription with no internet required
 Private on-device processing
 Fast transcription using CPU or NVIDIA GPU acceleration
@@ -35,11 +36,17 @@ Anyone who values privacy and data security
 🚀 Why Choose EKHOS AI?
 
 ✅ Keep your recordings on your device
+
 ✅ No cloud dependency required for transcription
+
 ✅ Fast local AI processing
+
 ✅ Easy-to-use interface
+
 ✅ Professional-quality transcripts
+
 ✅ Privacy-focused by design
+
 
 🌐 Website
 
