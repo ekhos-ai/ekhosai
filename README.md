@@ -11,27 +11,48 @@ Unlike many transcription tools that upload recordings to external servers, EKHO
 ⚡ Key Features
 
 Offline transcription with no internet required
+
 Private on-device processing
-Fast transcription using CPU or NVIDIA GPU acceleration
+
+Fast transcription using NVIDIA GPU
+
+Works on CPU transcription
+
 Multiple transcription quality modes
+
 Speaker detection and speaker labels
+
 AI-generated meeting notes and summaries
+
 Timestamped transcripts
+
 Export transcripts in multiple formats
+
 Search and navigate transcripts easily
+
 Supports audio and video files
+
 Designed for business, education, healthcare, legal, journalism, research, and personal use
+
 
 🎯 Perfect For
 
 Business meetings
+
 Journalists and media professionals
+
 Researchers and academics
+
 Students and educators
+
 Healthcare professionals
+
 Legal professionals
+
 Podcasters and content creators
+
 Anyone who values privacy and data security
+
 
 🚀 Why Choose EKHOS AI?
 
@@ -41,9 +62,9 @@ Anyone who values privacy and data security
 
 ✅ Fast local AI processing
 
-✅ Easy-to-use interface
+✅ Easy-to-use modern interface
 
-✅ Professional-quality transcripts
+✅ Professional-quality generated transcripts
 
 ✅ Privacy-focused by design
 
