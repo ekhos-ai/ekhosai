@@ -20,7 +20,9 @@ Export transcripts in multiple formats
 Search and navigate transcripts easily
 Supports audio and video files
 Designed for business, education, healthcare, legal, journalism, research, and personal use
+
 🎯 Perfect For
+
 Business meetings
 Journalists and media professionals
 Researchers and academics
@@ -29,6 +31,7 @@ Healthcare professionals
 Legal professionals
 Podcasters and content creators
 Anyone who values privacy and data security
+
 🚀 Why Choose EKHOS AI?
 
 ✅ Keep your recordings on your device
